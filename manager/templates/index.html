@@ -1,0 +1,21 @@
+{% extends  'base.html' %}
+
+{% block content %}
+<h1> there they are :</h1> 
+<table class="table">
+    {% for user in users %}
+      <tbody>
+        <tr>
+          <th scope="col">{{user.staff_name}}</th>
+          <th scope="col">{{user.staff_department}}</th>
+          <th scope="col">{{user.staff_contact}}</th>
+          
+        </tr>
+      </tbody>
+  
+   {% endfor%}
+   <p>
+    <a href="{% url 'progress' %}"> <h3> File Progress </h3></a>
+    <a href="{% url 'portal'  %}"> Portal </a>
+   </p>{% endblock %}
+   
